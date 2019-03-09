@@ -13,13 +13,27 @@
 
 5. (値が1の)曲線から曲線が引けなくなったら次のインクリメントした曲線(この場合は値が2の曲線)から曲線を生成する。
 
-(作成中)
+### 完成図
 
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
 
+赤色の曲線(値が1の曲線)を引く。
+
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_2.png)
+
+赤色の曲線を始点とした曲線を引く。
+
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_3.png)
+
+赤色の曲線を始点とした曲線を引けなくなったら、
+赤色の曲線(値が1の曲線)の次に引いた曲線(値が2の曲線)を始点とした曲線を引く。
+※この場合は青紫色。
+
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_4.png)
+
+この操作を繰り返す。
+
+### 曲線の遷移
 ```
 ・始点
 赤色
