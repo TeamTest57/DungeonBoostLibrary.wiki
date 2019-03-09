@@ -14,7 +14,7 @@
 
 5. (値が1の)曲線から曲線が引けなくなったら次のインクリメントした曲線(この場合は値が2の曲線)から曲線を生成する。
 
-### 完成図
+### 完成図(例)
 
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
 
@@ -36,7 +36,7 @@
 
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
 
-### 曲線の遷移
+### 曲線の遷移(例)
 ```
 ・始点
 赤色
