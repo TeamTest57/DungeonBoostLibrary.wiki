@@ -31,7 +31,7 @@
 
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_4.png)
 
-この操作を繰り返す。
+この操作を曲線が引けなくなるまで繰り返す。
 
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
 
