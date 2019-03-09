@@ -1,1 +1,2 @@
 ### [街の自動生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/TownGenerator1)
+### [街の自動生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/TownGenerator2)
