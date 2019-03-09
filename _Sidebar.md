@@ -10,3 +10,5 @@
 ### [地形の自動生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/TerrainGenerator1)
 
 ## ダンジョン
+
+### [迷路の自動生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/MazeGenerator1)
