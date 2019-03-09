@@ -33,6 +33,8 @@
 
 この操作を繰り返す。
 
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
+
 ### 曲線の遷移
 ```
 ・始点
