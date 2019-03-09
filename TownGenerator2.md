@@ -2,6 +2,11 @@
 
 (作成中)
 
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_1.png)
+
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_2.png)
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_3.png)
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/bigTG2_4.png)
 ```
 ・始点
 赤色
