@@ -28,3 +28,5 @@ createTown(Matrix matrix, size_t x, size_t y, size_t x_min, size_t x_max, size_t
 1110111101101111
 1110111101101111
 ```
+
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/TG1.png)
