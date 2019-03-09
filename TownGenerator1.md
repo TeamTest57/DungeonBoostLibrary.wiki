@@ -13,7 +13,7 @@ matrixに、
 関数例
 ```cpp
 template<typename Matrix>
-createTown(Matrix matrix, size_t x, size_t y, size_t x_min, size_t x_max, size_t y_min, size_t y_max, size_t l_min, size_t l_max);
+createTown(Matrix& matrix, size_t x, size_t y, size_t x_min, size_t x_max, size_t y_min, size_t y_max, size_t l_min, size_t l_max);
 ```
 
 (例:x=16, y=8, x_min=2, x_max=5, y_min=3, y_max=4, l_min=1, l_max=2)
