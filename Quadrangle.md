@@ -27,6 +27,7 @@ bool createQuadrangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, 
 
 ### エラー処理
 (x1, y1, x2, y2, x3, y3)のどれかが配列の容量を超えている場合。
+
 ---
 
 例(x=64, y=64,x1=8, y1=19,x2=47, y2=12,x3=12, y3=47,x4=55, y4=51, value=1)
