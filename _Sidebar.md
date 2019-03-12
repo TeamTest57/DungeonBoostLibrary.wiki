@@ -20,3 +20,31 @@
 ### [星の生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star1)
 
 ### [星の生成2](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star2)
+
+# [実装済]
+
+### Simple Voronoi Island
+### Simple Cellular Automaton Island
+### Simple Biome Island
+### Biome Island
+### Fractal Island
+### Chunk Island
+### Simple Diamond Square Average Island
+### Simple Diamond Square Average Island Corner
+### RogueLike
+### Simple RogueLike
+### Maze Dig
+### RogueLike Cave
+### DungeonInit
+### Border
+### BorderOdd
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 
