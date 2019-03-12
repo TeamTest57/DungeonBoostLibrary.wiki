@@ -12,3 +12,7 @@
 ## ダンジョン
 
 ### [迷路の自動生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/MazeGenerator1)
+
+## 図形
+
+### [星の生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star1)
