@@ -21,9 +21,9 @@ template<typename Matrix>
 createQuadrangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, size_t x2, size_t y2, size_t x3, size_t y3, size_t x4, size_t y4, size_t value);
 ```
 
-例(x=32, y=32,x1=32, y1=32,x2=32, y2=32,x3=32, y3=32,x4=32, y4=32, value=1)
+例(x=32, y=32,x1=8, y1=19,x2=47, y2=12,x3=12, y3=47,x4=55, y4=51, value=1)
 ※灰色が0, 黒色が1
-
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/quad64.png)
 
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
