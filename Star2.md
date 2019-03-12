@@ -25,7 +25,7 @@ createStar(Matrix& matrix, size_t x, size_t y, size_t star_x, size_t star_y, siz
 
 例(x=64, y=64, star_x=31, star_y=31, star_r=25, theta=30.0, value=1)
 ※灰色が0, 黒色が1
-![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star64_30.png)
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star64_rad30.png)
 
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
