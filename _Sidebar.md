@@ -23,6 +23,8 @@
 
 ### [四角形の生成](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Quadrangle)
 
+### [三角形の生成](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Triangle)
+
 # [実装済]
 
 ### Simple Voronoi Island
