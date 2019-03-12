@@ -38,13 +38,11 @@
 ### DungeonInit
 ### Border
 ### BorderOdd
-### 
-### 
-### 
-### 
-### 
-### 
-### 
-### 
-### 
-### 
+### PointGrid
+### PointGridField
+### PointGridFieldPutBlock
+### Reversi
+### Chess
+### Mountain
+### Pen
+### Bucket
