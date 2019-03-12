@@ -19,6 +19,11 @@ template<typename Matrix>
 createStar(Matrix& matrix, size_t x, size_t y, size_t star_x, size_t star_y, size_t star_r, size_t value);
 ```
 
+例(x=32, y=32, star_x=15, star_y=15, star_r=11, value=1)
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star32.png)
+
+例(x=64, y=64, star_x=31, star_y=31, star_r=25, value=1)
+![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star64.png)
 
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
