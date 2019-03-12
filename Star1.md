@@ -20,9 +20,11 @@ createStar(Matrix& matrix, size_t x, size_t y, size_t star_x, size_t star_y, siz
 ```
 
 例(x=32, y=32, star_x=15, star_y=15, star_r=11, value=1)
+※灰色が0, 黒色が1
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star32.png)
 
 例(x=64, y=64, star_x=31, star_y=31, star_r=25, value=1)
+※灰色が0, 黒色が1
 ![](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/DBL/star64.png)
 
 # 当記事のライセンス
