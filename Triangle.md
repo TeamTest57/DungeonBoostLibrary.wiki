@@ -20,7 +20,7 @@ matrixに、
 実装関数
 ```cpp
 template<typename Matrix>
-bool createTriangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, size_t x2, size_t y2, size_t x3, size_t y3,  size_t value) {
+bool createTriangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, size_t x2, size_t y2, size_t x3, size_t y3,  int value) {
 /* 処理 */
 }
 ```
