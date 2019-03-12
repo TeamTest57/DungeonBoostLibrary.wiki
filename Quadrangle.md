@@ -26,7 +26,9 @@ bool createQuadrangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, 
 ```
 
 ### エラー処理
-(x1, x2, x3)のどれかがx以上または、(y1, y2, y3)のどれかがy以上の場合。
+(x1, x2, x3, x4)のどれかがx以上または、(y1, y2, y3, y4)のどれかがy以上の場合。
+
+return false;(エラー以外の場合はreturn true;)
 
 ---
 
