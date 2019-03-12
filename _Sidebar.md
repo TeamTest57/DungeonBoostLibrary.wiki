@@ -16,3 +16,5 @@
 ## 図形
 
 ### [星の生成1](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star1)
+
+### [星の生成2](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star2)
