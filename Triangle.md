@@ -15,11 +15,20 @@ matrixに、
 
 以上の条件を満たす生成を作成する。
 
-関数例
+---
+
+実装関数
 ```cpp
 template<typename Matrix>
-createTriangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, size_t x2, size_t y2, size_t x3, size_t y3,  size_t value);
+bool createTriangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, size_t x2, size_t y2, size_t x3, size_t y3,  size_t value) {
+/* 処理 */
+}
 ```
+
+### エラー処理
+(x1, x2, x3)のどれかがx以上または、(y1, y2, y3)のどれかがy以上の場合。
+
+---
 
 例(x=64, y=64,x1=8, y1=19,x2=47, y2=12,x3=55, y3=51, value=1)
 ※灰色が0, 黒色が1
