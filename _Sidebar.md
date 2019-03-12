@@ -21,6 +21,8 @@
 
 ### [星の生成2](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Star2)
 
+### [四角形の生成](https://github.com/Kasugaccho/DungeonBoostLibrary/wiki/Quadrangle)
+
 # [実装済]
 
 ### Simple Voronoi Island
