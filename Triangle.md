@@ -27,6 +27,7 @@ bool createTriangle(Matrix& matrix, size_t x, size_t y, size_t x1, size_t y1, si
 
 ### エラー処理
 (x1, x2, x3)のどれかがx以上または、(y1, y2, y3)のどれかがy以上の場合。
+
 return false;(エラー以外の場合はreturn true;)
 
 ---
